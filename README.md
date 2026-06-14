@@ -1,3 +1,5 @@
+<img width="1080" height="270" alt="image" src="https://github.com/user-attachments/assets/f4fcefa1-03bf-4af5-b6ab-861fbd7fd106" />
+
 # Hi, I'm Siddhesh 👋
 
 Software Engineer focused on building products that solve real user problems.
