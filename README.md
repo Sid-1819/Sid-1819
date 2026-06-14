@@ -42,6 +42,5 @@ Secure, ephemeral secret-sharing tool for developers.
 ## 🔗 Links
 
 - Website: https://tabwise.visionly.dev
-- LinkedIn: YOUR_LINKEDIN
-- Chrome Web Store: YOUR_STORE_LINK
-- YouTube: YOUR_CHANNEL
+- LinkedIn: [YOUR_LINKEDIN](https://www.linkedin.com/in/siddhesh-shirdhankar-8024871a7/)
+- Chrome Web Store: [YOUR_STORE_LINK](https://chromewebstore.google.com/detail/tab-wise/ohpilcjcbejponkajcccllodpgcnnlpg)
